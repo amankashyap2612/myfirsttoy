@@ -1,0 +1,301 @@
+@font-face {font-family: RobotoLR;src: url("//cdn.fcglcdn.com/brainbees/fonts/Roboto400.woff2") format("woff2"), url("//cdn.fcglcdn.com/brainbees/fonts/Roboto400.woff") format("woff");font-display: block}
+@font-face {font-family: RobotoMB;src: url("//cdn.fcglcdn.com/brainbees/fonts/Roboto500.woff2") format("woff2"), url("//cdn.fcglcdn.com/brainbees/fonts/Roboto500.woff") format("woff");font-display: block}
+@font-face {font-family: fc_icon;src: url("//cdn.fcglcdn.com/brainbees/fonts/fc_icon.woff2") format("woff2"), url("//cdn.fcglcdn.com/brainbees/fonts/fc_icon.woff") format("woff");font-weight: 400;font-style: normal;font-display: block}
+[class*=" icon-"]:before, [class*="fcicon-"]:before, [class^="fcicon-"]:before, [class^="icon-"]:before, [data-icon-font]:before, [data-icon]:before, [fc-data-icon]:before, [fc-font]:before {font-family: fc_icon !important;font-style: normal !important;font-weight: 400 !important;font-variant: normal !important;text-transform: none !important;line-height: 1;-webkit-font-smoothing: antialiased;-moz-osx-font-smoothing: grayscale}
+[data-icon]:before {content: attr(data-icon);}[data-icon-font]:before {content: attr(data-icon-font);}[fc-font]:before {content: attr(fc-font);}[fc-data-icon]:before {content: attr(fc-data-icon);}
+body,button,input,select,textarea {font-family: RobotoLR, Arial, sans-serif;font-weight: 400;color: #212121}
+.B90_yellow{font-family:RobotoMB;font-size:90px;color:#fff200;line-height:114px}
+.B72_42{font-family:RobotoMB;font-size:72px;color:#424242;line-height:86px}
+.B60_gren{font-family:RobotoMB;font-size:60px;color:#6fb85a;line-height:90px}
+.B60_pink{font-family:RobotoMB;font-size:60px;color:#d3338e;line-height:90px}
+.B50_pink{font-family:RobotoMB;font-size:50px;color:#d3338e;line-height:75px}
+.L40_75{font-family:RobotoLR;font-size:40px;color:#757575;line-height:58px}
+.B36_pink{font-family:RobotoMB;font-size:36px;color:#d3338e;line-height:54px}
+.B32_pink{font-family:RobotoMB;font-size:32px;color:#d3338e;line-height:48px}
+.B32_orange{font-family:RobotoMB;font-size:32px;color:#ff941e;line-height:48px}
+.M32_white{font-family:RobotoMB;font-size:32px;color:#fff;line-height:48px}
+.B30_42{font-family:RobotoMB;font-size:30px;color:#424242;line-height:45px}
+.B30_pink{font-family:RobotoMB;font-size:30px;color:#ef4e83;line-height:45px}
+.B30_green{font-family:RobotoMB;font-size:30px;color:#6fb85a;line-height:45px}
+.B28_42{font-family:RobotoMB;font-size:28px;color:#424242;line-height:38px}
+.B28_21{font-family:RobotoMB;font-size:28px;color:#212121;line-height:38px}
+.B28_white{font-family:RobotoMB;font-size:28px;color:#fff;line-height:38px}
+.M28_75{font-family:RobotoMB;font-size:28px;color:#757575;line-height:38px}
+.B26_white{font-family:RobotoMB;font-size:26px;color:#fff;line-height:39px}
+.B26_orange{font-family:RobotoMB;font-size:26px;color:#ef8443;line-height:39px}
+.SB26_42{font-family:RobotoMB;font-size:26px;color:#424242;line-height:39px}
+.M26_42{font-family:RobotoMB;font-size:26px;color:#424242;line-height:39px}
+.M25_75{font-family:RobotoMB;font-size:25px;color:#424242;line-height:36px}
+.B24_00{font-family:RobotoMB;font-size:24px;color:#000;line-height:25px}
+.B24_42{font-family:RobotoMB;font-size:24px;color:#424242;line-height:33px}
+.B24_white{font-family:RobotoMB;font-size:24px;color:#fff;line-height:36px}
+.SB24_42{font-family:RobotoMB;font-size:24px;color:#424242;line-height:36px}
+.M24_white{font-family:RobotoMB;font-size:24px;color:#fff;line-height:30px}
+.M24_42{font-family:RobotoMB;font-size:24px;color:#424242;line-height:36px}
+.M24_e5{font-family:RobotoMB;font-size:24px;color:#e5e5e5;line-height:36px}
+.R24_42{font-family:RobotoMB;font-size:24px;color:#424242;line-height:33px}
+.R24_FF{font-family:RobotoLR;font-size:24px !important;color:#fff;line-height:33px}
+.EB22_white{font-family:RobotoMB;font-size:22px;color:#fff;line-height:33px}
+.B22_pink{font-family:RobotoMB;font-size:22px;color:#d3338e;line-height:33px}
+.B22_white{font-family:RobotoMB;font-size:22px;color:#fff;line-height:30px}
+.B22_42{font-family:RobotoMB;font-size:22px;color:#424242;line-height:30px}
+.SB22_42{font-family:RobotoMB;font-size:22px;color:#424242;line-height:33px}
+.M22_75{font-family:RobotoMB;font-size:22px;color:#757575;line-height:33px}
+.M22_42{font-family:RobotoMB;font-size:22px;color:#424242;line-height:30px}
+.M22_orange{font-family:RobotoMB;font-size:22px;color:#ef8443;line-height:33px}
+.M22_red{font-family:RobotoMB;font-size:22px;color:#e53935;line-height:30px}
+.M22_white{font-family:RobotoMB;font-size:22px;color:#fff;line-height:30px}
+.R22_white{font-family:RobotoLR;font-size:22px;color:#fff;line-height:30px}
+.R22_42{font-family:RobotoLR;font-size:22px;color:#424242;line-height:30px}
+.L22_75{font-family:RobotoLR;font-size:22px;color:#757575;line-height:30px}
+.M21_link{font-family:RobotoMB;font-size:21px;color:#2979ff;line-height:25px}
+.B20_42{font-family:RobotoMB;font-size:20px;color:#424242;line-height:28px}
+.B20_21{font-family:RobotoMB;font-size:20px;color:#212121;line-height:28px}
+.B20_blue{font-family:RobotoMB;font-size:20px;color:#00325f;line-height:28px}
+.SB20_42{font-family:RobotoMB;font-size:20px;color:#424242;line-height:30px}
+.M20_42{font-family:RobotoMB;font-size:20px;color:#424242;line-height:28px}
+.M20_link{font-family:RobotoMB;font-size:20px;color:#2979ff;line-height:30px}
+.M20_75{font-family:RobotoMB;font-size:20px;color:#757575;line-height:30px}
+.M20_pink{font-family:RobotoMB;font-size:20px;color:#d3338e;line-height:30px}
+.M20_red{font-family:RobotoMB;font-size:20px;color:#e53935;line-height:28px}
+.R20_21{font-family:RobotoLR;font-size:20px;color:#212121;line-height:28px}
+.R20_green{font-family:RobotoLR;font-size:20px;color:#7cb342;line-height:28px}
+.R20_75{font-family:RobotoLR;font-size:20px;color:#757575;line-height:28px}
+.R20_42{font-family:RobotoLR;font-size:20px;color:#424242;line-height:28px}
+.SB19_pink{font-family:RobotoMB;font-size:19px;color:#d3338e;line-height:27px}
+.SB19_blue{font-family:RobotoMB;font-size:19px;color:#17bde2;line-height:27px}
+.SB19_violet{font-family:RobotoMB;font-size:19px;color:#93369b;line-height:27px}
+.B19_9e{font-family:RobotoMB;font-size:19px;color:#9e9e9e;line-height:27px}
+.M19_white{font-family:RobotoMB;font-size:19px;color:#fff !important;line-height:27px}
+.B18_white{font-family:RobotoMB;font-size:18px;color:#fff;line-height:25px}
+.B18_42{font-family:RobotoMB;font-size:18px;color:#424242;line-height:25px}
+.B18_21{font-family:RobotoMB;font-size:18px;color:#212121;line-height:25px}
+.B18_orange{font-family:RobotoMB;font-size:18px;color:#ff7043;line-height:25px}
+.B18_blue{font-family:RobotoMB;font-size:18px;color:#00325f;line-height:27px}
+.B18_pink{font-family:RobotoMB;font-size:18px;color:#d3338e;line-height:25px}
+.M18_blue{font-family:RobotoMB;font-size:18px;color:#2979ff;line-height:25px}
+.M18_42{font-family:RobotoMB;font-size:18px !important;color:#424242;line-height:25px}
+.M18_75{font-family:RobotoMB;font-size:18px;color:#757575;line-height:25px}
+.M18_orange{font-family:RobotoMB;font-size:18px;color:#ff7043 !important;line-height:25px}
+.M18_link{font-family:RobotoMB;font-size:18px;color:#2979ff;line-height:25px}
+.M18_green{font-family:RobotoMB;font-size:18px;color:#7cb342;line-height:27px}
+.M18_white{font-family:RobotoMB;font-size:18px;color:#fff;line-height:24px}
+.M18_21{font-family:RobotoMB;font-size:18px;color:#212121;line-height:25px}
+.M18_red{font-family:RobotoMB;font-size:18px;color:#e53935;line-height:22px}
+.R18_orange{font-family:RobotoLR;font-size:18px;color:#ff7043 !important;line-height:25px}
+.R18_61{font-family:RobotoLR;font-size:18px;color:#616161;line-height:27px}
+.R18_red{font-family:RobotoLR;font-size:18px;color:#e53935;line-height:25px}
+.R18_white{font-family:RobotoLR;font-size:18px;color:#fff;line-height:24px}
+.R18_42{font-family:RobotoLR;font-size:18px;color:#424242;line-height:25px}
+.R18_link{font-family:RobotoLR;font-size:18px;color:#2979ff;line-height:25px}
+.B17_42{font-family:RobotoMB;font-size:17px;color:#424242;line-height:24px}
+.B17_21{font-family:RobotoMB;font-size:17px;color:#212121;line-height:24px}
+.M17_42{font-family:RobotoMB;font-size:17px;color:#424242;line-height:24px}
+.M17_9e{font-family:RobotoMB;font-size:17px;color:#9e9e9e;line-height:24px}
+.M17_21{font-family:RobotoMB;font-size:17px;color:#212121;line-height:24px}
+.M17_FF{font-family:RobotoMB;font-size:17px;color:#fff;line-height:24px}
+.R17_42{font-family:RobotoLR;font-size:17px;color:#424242;line-height:24px}
+.R17_white_italic{font-family:RobotoLR;font-size:17px;color:#fff !important;line-height:24px;font-style: italic}
+.EB16_42{font-family:RobotoMB;font-size:16px;color:#424242;line-height:22px}
+.EB16_red{font-family:RobotoMB;font-size:16px;color:#fc737b;line-height:20px}
+.B16_aquamarine_green{font-family:RobotoMB;font-size:16px;color:#21c099;line-height:22px}
+.B16_bd{font-family:RobotoMB;font-size:16px;color:#bdbdbd;line-height:22px}
+.B16_21{font-family:RobotoMB;font-size:16px;color:#212121;line-height:22px}
+.B16_42{font-family:RobotoMB;font-size:16px;color:#424242;line-height:22px}
+.B16_link{font-family:RobotoMB;font-size:16px;color:#2979ff;line-height:22px}
+.B16_white{font-family:RobotoMB !important;font-size:16px !important;color:#fff;line-height:22px}
+.B16_orange{font-family:RobotoMB;font-size:16px;color:#ff7043;line-height:22px}
+.B16_blue{font-family:RobotoMB;font-size:16px;color:#00325f;line-height:22px}
+.B16_green{font-family:RobotoMB;font-size:16px;color:#6fb85a;line-height:22px}
+.SB16_white{font-family:RobotoMB;font-size:16px;color:#fff;line-height:22px}
+.SB16_42{font-family:RobotoMB;font-size:16px;color:#424242;line-height:22px}
+.M16_blue{font-family:RobotoMB;font-size:16px;color:#00325f;line-height:22px}
+.M16_link{font-family:RobotoMB;font-size:16px;color:#2979ff;line-height:22px}
+.M16_orange{font-family:RobotoMB !important;font-size:16px !important;color:#ff7043 !important;line-height:22px !important}
+.M16_pink{font-family:RobotoMB;font-size:16px;color:#f56996;line-height:22px}
+.M16_white{font-family:RobotoMB;font-size:16px;color:#fff;line-height:22px}
+.M16_61{font-family:RobotoMB;font-size:16px;color:#616161;line-height:22px}
+.M16_42{font-family:RobotoMB;font-size:16px !important;color:#424242 !important;line-height:22px !important}
+.M16_21{font-family:RobotoMB;font-size:16px;color:#212121;line-height:22px}
+.M16_75{font-family:RobotoLR;font-size:16px;color:#757575;line-height:22px}
+.R16_42{font-family:RobotoLR;font-size:16px !important;color:#424242 !important;line-height:22px}
+.R16_blue{font-family:RobotoLR;font-size:16px;color:#2979ff;line-height:22px}
+.R16_9e{font-family:RobotoLR;font-size:16px;color:#9e9e9e !important;line-height:22px}
+.R16_75{font-family:RobotoLR;font-size:16px;color:#757575;line-height:24px}
+.R16_white{font-family:RobotoLR;font-size:16px;color:#fff;line-height:22px}
+.R16_72{font-family:RobotoLR;font-size:16px;color:#727272;line-height:24px}
+.R16_link{font-family:RobotoLR;font-size:16px;color:#2979ff;line-height:22px}
+.R16_61{font-family:RobotoLR;font-size:16px;color:#616161;line-height:22px}
+.SB15_42{font-family:RobotoMB;font-size:15px;color:#424242;line-height:21px}
+.B15_75{font-family:RobotoMB;font-size:15px;color:#757575;line-height:21px}
+.B15_42{font-family:RobotoMB;font-size:15px;color:#424242;line-height:21px}
+.B15_white{font-family:RobotoMB;font-size:15px;color:#fff;line-height:21px}
+.B15_21{font-family:RobotoMB;font-size:15px;color:#212121;line-height:20px}
+.M15_orange{font-family:RobotoMB;font-size:15px;color:#ff7043;line-height:21px}
+.M15_fc{font-family:RobotoMB;font-size:15px;color:#fc88af;line-height:21px}
+.M15_75{font-family:RobotoMB;font-size:15px;color:#757575;line-height:21px}
+.M15_42{font-family:RobotoMB;font-size:15px;color:#424242;line-height:21px}
+.M15_61{font-family:RobotoMB;font-size:15px;color:#616161;line-height:21px}
+.M15_white{font-family:RobotoMB;font-size:15px;color:#fff;line-height:22px}
+.M15_ff{font-family:RobotoMB;font-size:15px;color:#fff;line-height:22px}
+.M15_link{font-family:RobotoMB;font-size:15px;color:#2979ff;line-height:21px}
+.M15_21{font-family:RobotoMB;font-size:15px;color:#212121;line-height:21px}
+.M15_blue{font-family:RobotoMB;font-size:15px;color:#00325f;line-height:21px;}
+.R15_21{font-family:RobotoLR;font-size:15px;color:#212121;line-height:21px}
+.R15_9e{font-family:RobotoLR;font-size:15px;color:#9e9e9e;line-height:21px}
+.R15_42{font-family:RobotoLR;font-size:15px;color:#424242;line-height:21px}
+.R15_61{font-family:RobotoLR;font-size:15px;color:#616161;line-height:21px}
+.R15_75{font-family:RobotoLR;font-size:15px;color:#757575;line-height:21px}
+.R15_red{font-family:RobotoLR;font-size:15px;color:#e53935;line-height:21px}
+.R15_white{font-family:RobotoLR;font-size:15px;color:#fff;line-height:21px}
+.R15_green{font-family:RobotoLR;font-size:15px;color:#7cb342;line-height:21px}
+.R15_link{font-family:RobotoLR;font-size:15px;color:#2979ff;line-height:21px}
+.R15_blue{font-family:RobotoLR;font-size:15px;color:#00325f;line-height:21px;}
+.B14_pink{font-family:RobotoMB;font-size:14px;color:#e83f78;line-height:20px}
+.B14_42{font-family:RobotoMB !important;font-size:14px !important;color:#424242 !important;line-height:20px}
+.B14_21{font-family:RobotoMB;font-size:14px !important;color:#212121;line-height:20px}
+.B14_link{font-family:RobotoMB;font-size:14px;color:#2979ff !important;line-height:20px}
+.B14_white{font-family:RobotoMB !important;font-size:14px !important;color:#fff !important;line-height:20px}
+.B14_61{font-family:RobotoMB;font-size:14px;color:#616161;line-height:20px}
+.B14_blue{font-family:RobotoMB;font-size:14px;color:#00325f;line-height:20px}
+.SB14_42{font-family:RobotoMB;font-size:14px;color:#424242;line-height:22px}
+.SB14_75{font-family:RobotoMB;font-size:14px;color:#757575;line-height:22px}
+.SB14_orange{font-family:RobotoMB;font-size:14px;color:#ff7043;line-height:22px}
+.M14_orange{font-family:RobotoMB;font-size:14px;color:#ff7043;line-height:20px}
+.M14_blue{font-family:RobotoMB;font-size:14px;color:#17bde2;line-height:20px}
+.M14_pink{font-family:RobotoMB;font-size:14px;color:#d3338e;line-height:20px}
+.M14_violet{font-family:RobotoMB;font-size:14px;color:#93369b;line-height:20px}
+.M14_42{font-family:RobotoMB;font-size:14px;color:#424242;line-height:20px}
+.M14_e5{font-family:RobotoMB;font-size:14px;color:#e53935;line-height:20px}
+.M14_21{font-family:RobotoMB;font-size:14px;color:#212121;line-height:20px}
+.M14_f5{font-family:RobotoMB;font-size:14px;color:#f56996;line-height:20px}
+.M14_white{font-family:RobotoMB;font-size:14px;color:#fff;line-height:20px}
+.M14_9e{font-family:RobotoMB;font-size:14px;color:#9e9e9e;line-height:20px}
+.M14_75{font-family:RobotoMB;font-size:14px;color:#757575;line-height:20px}
+.M14_link{font-family:RobotoMB;font-size:14px;color:#2979ff;line-height:20px}
+.M14_ee{font-family:RobotoMB;font-size:14px;color:#eee;line-height:20px}
+.M14_61{font-family:RobotoMB;font-size:14px;color:#616161;line-height:20px}
+.M14_green{font-family:RobotoMB;font-size:14px;color:#7cb342;line-height:20px}
+.R14_blue{font-family:RobotoLR;font-size:14px;color:#2979ff;line-height:20px}
+.R14_42{font-family:RobotoLR;font-size:14px !important;color:#424242;line-height:20px}
+.R14_75{font-family:RobotoLR;font-size:14px !important;color:#757575;line-height:20px}
+.R14_orange{font-family:RobotoLR;font-size:14px;color:#ff7043;line-height:20px}
+.R14_link{font-family:RobotoLR;font-size:14px;color:#2979ff;line-height:20px}
+.R14_white{font-family:RobotoLR;font-size:14px;color:#fff;line-height:20px}
+.R14_pink{font-family:RobotoLR;font-size:14px;color:#f56996;line-height:20px}
+.R14_e5{font-family:RobotoLR;font-size:14px;color:#e53935;line-height:20px}
+.R14_61{font-family:RobotoLR;font-size:14px;color:#616161;line-height:20px}
+.R14_7c{font-family:RobotoLR;font-size:14px;color:#7cbb42;line-height:20px}
+.R14_9e{font-family:RobotoLR;font-size:14px !important;color:#9e9e9e !important;line-height:20px}
+.R14_bd{font-family:RobotoLR;font-size:14px;color:#bdbdbd;line-height:20px}
+.R14_red{font-family:RobotoLR;font-size:14px;color:#e53935;line-height:20px}
+.R14_21{font-family:RobotoLR;font-size:14px;color:#212121;line-height:20px}
+.R14_green{font-family:RobotoLR;font-size:14px;color:#7cbb42;line-height:20px;}
+.L14_9e{font-family:RobotoLR;font-size:14px;color:#9e9e9e;line-height:20px}
+.L14_42{font-family:RobotoLR;font-size:14px;color:#424242;line-height:20px}
+.L14_90{font-family:RobotoLR;font-size:14px;color:#909090;line-height:20px}
+.B13_42{font-family:RobotoMB !important;font-size:13px !important;color:#424242;line-height:18px}
+.B13_white{font-family:RobotoMB;font-size:13px;color:#fff;line-height:18px}
+.B13_blue{font-family:RobotoMB;font-size:13px;color:#00325f;line-height:18px}
+.B13_21{font-family:RobotoMB;font-size:13px;color:#212121;line-height:18px;}
+.M13_orange{font-family:RobotoMB;font-size:13px;color:#ff7043;line-height:18px}
+.M13_42{font-family:RobotoMB;font-size:13px;color:#424242;line-height:18px}
+.M13_75{font-family:RobotoMB;font-size:13px;color:#757575;line-height:18px}
+.M13_pink{font-family:RobotoMB;font-size:13px;color:#f56997;line-height:18px}
+.M13_61{font-family:RobotoMB;font-size:13px;color:#616161;line-height:18px}
+.M13_blue{font-family:RobotoMB;font-size:13px;color:#164db3;line-height:22px}
+.M13_link{font-family:RobotoMB;font-size:13px;color:#2979ff;line-height:18px}
+.M13_white{font-family:RobotoMB;font-size:13px;color:#fff;line-height:18px}
+.M13_green{font-family:RobotoMB;font-size:13px;color:#27a63f;line-height:18px;}
+.R13_blue{font-family:RobotoLR;font-size:13px;color:#00325f;line-height:18px}
+.R13_75{font-family:RobotoLR;font-size:13px;color:#757575;line-height:18px}
+.R13_orange{font-family:RobotoLR;font-size:13px;color:#ff7043;line-height:18px}
+.R13_9e{font-family:RobotoLR;font-size:13px;color:#9e9e9e;line-height:18px}
+.R13_42{font-family:RobotoLR!important;font-size:13px;color:#424242;line-height:18px}
+.R13_fc{font-family:RobotoLR;font-size:13px;color:#fc88af;line-height:18px}
+.R13_white{font-family:RobotoLR;font-size:13px;color:#fff;line-height:18px}
+.R13_61{font-family:RobotoLR;font-size:13px;color:#616161;line-height:18px}
+.R13_green{font-family:RobotoLR;font-size:13px;color:#7cb342;line-height:18px}
+.R13_link{font-family:RobotoLR;font-size:13px;color:#2979ff;line-height:18px}
+.R13_red{font-family:RobotoLR;font-size:13px;color:#e53935;line-height:18px}
+.L13_42{font-family:RobotoLR;font-size:13px;color:#424242;line-height:18px}
+.L13_75{font-family:RobotoLR;font-size:13px;color:#757575;line-height:18px}
+.B12_42{font-family:RobotoMB;font-size:12px;color:#424242;line-height:17px}
+.B12_red{font-family:RobotoMB;font-size:12px;color:#e53935;line-height:17px}
+.B12_12{font-family:RobotoMB;font-size:12px;color:#121212;line-height:17px}
+.B12_21{font-family:RobotoMB;font-size:12px;color:#212121;line-height:17px}
+.B12_75{font-family:RobotoMB;font-size:12px;color:#757575;line-height:17px}
+.B12_orange{font-family:RobotoMB;font-size:12px;color:#ff7043;line-height:17px}
+.B12_blue{font-family:RobotoMB;font-size:12px;color:#757575;line-height:17px}
+.B12_white{font-family:RobotoMB;font-size:12px;color:#fff;line-height:18px}
+.M12_blue{font-family:RobotoMB;font-size:12px;color:#00325f;line-height:17px}
+.M12_61{font-family:RobotoMB;font-size:12px;color:#616161;line-height:17px}
+.M12_75{font-family:RobotoMB;font-size:12px !important;color:#757575;line-height:17px}
+.M12_42{font-family:RobotoMB;font-size:12px;color:#424242;line-height:17px}
+.M12_FF,.M12_white{font-family:RobotoMB;font-size:12px !important;color:#fff;line-height:18px}
+.M12_red{font-family:RobotoMB;font-size:12px;color:#e53935;line-height:17px}
+.M12_21{font-family:RobotoMB;font-size:12px;color:#212121;line-height:17px}
+.M12_link{font-family:RobotoMB;font-size:12px;color:#2979ff;line-height:17px;}
+.R12_blue{font-family:RobotoLR;font-size:12px;color:#00325f;line-height:17px}
+.R12_75{font-family:RobotoLR;font-size:12px !important;color:#757575 !important;line-height:17px}
+.R12_42{font-family:RobotoLR!important;font-size:12px;color:#424242;line-height:17px}
+.R12_link{font-family:RobotoLR;font-size:12px !important;color:#2979ff !important;line-height:17px}
+.R12_green{font-family:RobotoLR;font-size:12px;color:#7cb342;line-height:17px}
+.R12_61{font-family:RobotoLR;font-size:12px !important;color:#616161;line-height:17px}
+.R12_red{font-family:RobotoLR;font-size:12px;color:#e53935;line-height:17px}
+.R12_orange{font-family:RobotoLR;font-size:12px !important;color:#ff7043 !important;line-height:17px}
+.R12_white{font-family:RobotoLR;font-size:12px !important;color:#fff !important;line-height:18px}
+.R12_9e{font-family:RobotoLR;font-size:12px !important;color:#9e9e9e !important;line-height:17px}
+.R12_21{font-family:RobotoLR;font-size:12px;color:#212121;line-height:17px}
+.R12_e83f78{font-family:RobotoLR;font-size:12px !important;color:#e83f78 !important;line-height:17px}
+.R12_62{font-family:RobotoLR;font-size:12px !important;color:#626262 !important;line-height:17px}
+.L12_61{font-family:RobotoLR;font-size:12px !important;color:#616161;line-height:17px}
+.L12_42{font-family:RobotoLR;font-size:12px;color:#424242;line-height:17px}
+.L12_75{font-family:RobotoLR;font-size:12px;color:#757575;line-height:17px}
+.L12_21{font-family:RobotoLR;font-size:12px;color:#212121;line-height:17px}
+.B11_white{font-family:RobotoMB;font-size:11px;color:#fff;line-height:16px}
+.M11_42{font-family:RobotoMB;font-size:11px;color:#424242;line-height:16px}
+.M11_75{font-family:RobotoMB;font-size:11px !important;color:#757575;line-height:16px}
+.M11_white,.M11_White{font-family:RobotoMB;font-size:11px;color:#fff;line-height:16px}
+.M11_21{font-family:RobotoMB;font-size:11px;color:#212121;line-height:16px;}
+.R11_42{font-family:RobotoLR;font-size:11px !important;color:#424242;line-height:16px}
+.R11_75{font-family:RobotoLR;font-size:11px !important;color:#757575 !important;line-height:16px}
+.R11_61{font-family:RobotoLR;font-size:11px;color:#616161;line-height:16px}
+.R11_white{font-family:RobotoLR;font-size:11px;color:#fff;line-height:16px}
+.R11_red{font-family:RobotoLR;font-size:11px !important;color:#e53935;line-height:16px}
+.R11_9e{font-family:RobotoLR;font-size:11px;color:#9e9e9e;line-height:16px}
+.R11_21{font-family:RobotoLR;font-size:11px;color:#212121;line-height:16px}
+.R11_link{font-family:RobotoLR;font-size:11px;color:#2979ff;line-height:16px;}
+.R11_pink{font-family:RobotoLR;font-size:11px !important;color:#f56997;line-height:16px}
+.L11_42{font-family:RobotoLR;font-size:11px;color:#424242;line-height:16px}
+.L11_red{font-family:RobotoLR;font-size:11px;color:#e53935;line-height:16px}
+.M10_white{font-family:RobotoMB;font-size:10px;color:#fff;line-height:14px}
+.M10_75{font-family:RobotoMB;font-size:10px !important;color:#757575;line-height:14px}
+.M10_red{font-family:RobotoMB;font-size:10px;color:#e53935;line-height:14px}
+.R10_link{font-family:RobotoLR;font-size:10px;color:#2979ff;line-height:14px}
+.R10_orange{font-family:RobotoLR;font-size:10px !important;color:#ff7043 !important;line-height:14px}
+.R10_pink{font-family:RobotoLR;font-size:10px;color:#ef4e83;line-height:14px}
+.R10_42{font-family:RobotoLR!important;font-size:10px !important;color:#424242 !important;line-height:14px !important}
+.R10_75{font-family:RobotoLR;font-size:10px;color:#757575;line-height:14px}
+.R10_green{font-family:RobotoLR;font-size:10px;color:#7cb342;line-height:14px}
+.R10_9e{font-family:RobotoLR;font-size:10px !important;color:#9e9e9e !important;line-height:10px}
+.R10_21{font-family:RobotoLR;font-size:10px;color:#212121;line-height:14px;}
+.L10_red{font-family:RobotoLR;font-size:10px !important;color:#e53935 !important;line-height:14px}
+.L10_61{font-family:RobotoLR;font-size:10px !important;color:#616161 !important;line-height:14px !important}
+.M9_42{font-family:RobotoMB;font-size:9px;color:#424242;line-height:12px}
+.M9_white{font-family:RobotoMB;font-size:9px !important;color:#fff;line-height:12px !important}
+.R9_61{font-family:RobotoLR;font-size:9px;color:#616161;line-height:12px}
+.R9_green{font-family:RobotoLR;font-size:9px;color:#7cb342;line-height:12px}
+.R9_link{font-family:RobotoLR;font-size:9px;color:#2979ff;line-height:12px}
+.R9_75{font-family:RobotoLR;font-size:9px;color:#757575;line-height:12px}
+.R9_42{font-family:RobotoLR;font-size:9px;color:#424242;line-height:12px}
+.R9_21{font-family:RobotoLR;font-size:9px;color:#212121;line-height:12px}
+.M8_42{font-family:RobotoMB;font-size:8px;color:#424242;line-height:12px}
+.tags_Left_1{font-family: RobotoLR;font-size: 10px;color:#e53935;background-color: #fff;border: 1px solid #e0e0e0;border-top-right-radius: 3px;border-bottom-right-radius: 3px;padding: 4px 4px 2px 3px}
+.tags_Left_single{font-family: RobotoLR;font-size: 10px;color:#e53935;border: 1px solid #e0e0e0;border-top-right-radius: 2px;border-bottom-right-radius: 2px;background-color: #fff;padding: 4px 4px 2px 3px}
+.tags{font-family: RobotoLR;font-size: 10px !important;color:#616161 !important;background-color: #fff;border: 1px solid #e0e0e0 !important;padding: 2px 4px 0 3px !important}
+.dividerline{border-top: 1px solid #e0e0e0}
+.add-to-cart{font-family: RobotoMB;font-size: 13px;color:#fff;background: #ff7043;padding: 7px 7px 4px}
+.add-cart-left-1{font-family: RobotoLR;font-size: 11px;color:#e53935}
+.cart-tags{font-family: RobotoLR!important;font-size: 11px !important;color:#616161 !important;border: 1px solid #e0e0e0 !important;padding: 1px 4px 1px 3px !important;background-color: #fff}
+h1,h2,h3,h4,h5,h6,b{font-weight: normal;font-family: RobotoMB;}

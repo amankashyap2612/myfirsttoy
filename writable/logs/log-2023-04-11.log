@@ -1,0 +1,204 @@
+CRITICAL - 2023-04-11 10:12:44 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('favicon.ico')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:13:06 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:13:50 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:14:03 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:14:08 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'icons', 'MFT667-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:14:17 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:14:34 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:15:29 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:16:04 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:16:24 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/assets', 'js', 'popper.min.js.map')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:17:19 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/assets', 'js', 'popper.min.js.map')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:17:20 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:20:33 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/assets', 'js', 'popper.min.js.map')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:20:34 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:20:40 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/assets', 'js', 'popper.min.js.map')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:20:41 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:26:51 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/assets', 'js', 'popper.min.js.map')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:26:51 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:27:22 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/assets', 'js', 'popper.min.js.map')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:27:22 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'icons', 'MFT667-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:28:06 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'icons', 'MFT667-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:30:54 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:30:59 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:30:59 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:35:00 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:35:04 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 10:35:33 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 12:03:35 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'home', 'firstoy.jpg')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 13:25:18 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'home', 'lotion-and-oil.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 19:07:47 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'thumbnails', 'mft265-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 19:07:49 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'products', 'icons', 'MFT667-1_11zon_1.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 21:35:20 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'home', 'register-now_2.jpg')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 23:07:46 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('privacy-policy')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-11 23:07:47 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('privacy-policy')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,222 @@
+ERROR - 2023-07-31 00:53:57 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->view('engineering-aut...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 00:53:57 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 4 APPPATH/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('engineering-automobile-construction-car-toys-set')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-31 02:12:56 --> syntax error, unexpected '='
+in APPPATH/Views/web/home.php on line 578.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1142): CodeIgniter\View\View->render('web/home', [], true)
+ 3 APPPATH/Controllers/Home.php(604): view('web/home', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->index()
+ 5 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 13:21:04 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoys-usbo...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 13:21:04 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoys-usborne-young-reading-stories-of-pirates')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 14:33:56 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->view('engineering-aut...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 14:33:56 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 4 APPPATH/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('engineering-automobile-construction-car-toys-set')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 14:43:19 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoy---eng...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 14:43:19 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoy---englishsanskrit-illustrated-board-book-for-children-with-clear-text-sanskrit-shlokasmantras-with-english-meaning-book-on-indias-rich-culture-and-tradition-round-edges-age-3-6in-x-6in')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 14:57:00 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoy---dog...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 14:57:00 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoy---dog-die-cut-animals-picture-book-for-children')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 15:35:16 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoy---my-...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 15:35:16 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoy---my-first-puffin-library')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-31 16:16:53 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 SYSTEMPATH/CodeIgniter.php(431): CodeIgniter\Filters\Filters->run('admin/product', 'before')
+ 5 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-31 16:17:01 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 SYSTEMPATH/CodeIgniter.php(431): CodeIgniter\Filters\Filters->run('admin/product', 'before')
+ 5 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-07-31 16:17:15 --> The action you requested is not allowed.
+in SYSTEMPATH/Security/Security.php on line 306.
+ 1 SYSTEMPATH/Security/Security.php(306): CodeIgniter\Security\Exceptions\SecurityException::forDisallowedAction()
+ 2 SYSTEMPATH/Filters/CSRF.php(55): CodeIgniter\Security\Security->verify(Object(CodeIgniter\HTTP\IncomingRequest))
+ 3 SYSTEMPATH/Filters/Filters.php(173): CodeIgniter\Filters\CSRF->before(Object(CodeIgniter\HTTP\IncomingRequest), null)
+ 4 SYSTEMPATH/CodeIgniter.php(431): CodeIgniter\Filters\Filters->run('admin/product', 'before')
+ 5 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 16:41:41 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoys-201-...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 16:41:41 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoys-201-amazing-activity-book---fun-activities-and-puzzles-for-children-spot-the-difference-logical-reasoning-patterns-and-tracing')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 16:45:04 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoys-201-...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 16:45:04 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('books', 'myfirstoys-201-amazing-activity-book---fun-activities-and-puzzles-for-children-spot-the-difference-logical-reasoning-patterns-and-tracing')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-07-31 23:33:06 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->view('engineering-aut...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-07-31 23:33:06 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 4 APPPATH/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('engineering-automobile-construction-car-toys-set')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

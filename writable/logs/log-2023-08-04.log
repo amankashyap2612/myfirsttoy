@@ -1,0 +1,92 @@
+CRITICAL - 2023-08-04 02:05:47 --> Argument 2 passed to CodeIgniter\Database\BaseBuilder::like() must be of the type string, null given, called in /home/customer/www/myfirstoys.com/public_html/system/Model.php on line 772
+in SYSTEMPATH/Database/BaseBuilder.php on line 954.
+ 1 SYSTEMPATH/Model.php(772): CodeIgniter\Database\BaseBuilder->like('cat_name', null, 'both')
+ 2 APPPATH/Controllers/Demo.php(24): CodeIgniter\Model->__call('like', [...])
+ 3 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Demo->search()
+ 4 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Demo))
+ 5 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-04 07:01:38 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->view('engineering-aut...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-04 07:01:38 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 4 APPPATH/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('engineering-automobile-construction-car-toys-set')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-04 15:07:49 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->view('engineering-aut...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-04 15:07:49 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 4 APPPATH/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('engineering-automobile-construction-car-toys-set')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-04 20:38:58 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->view('engineering-aut...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-04 20:38:58 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 4 APPPATH/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('engineering-automobile-construction-car-toys-set')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-04 20:38:59 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->view('engineering-aut...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-04 20:38:59 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories)' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 4 APPPATH/Controllers/Products.php(571): CodeIgniter\Database\BaseConnection->query('SELECT pid FROM mft_product WHERE FIND_IN_SET(, product_categories)')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('engineering-automobile-construction-car-toys-set')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

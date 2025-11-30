@@ -1,0 +1,30 @@
+CRITICAL - 2023-03-28 08:21:24 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('baby-utility')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-28 08:23:31 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('impulse-toys')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-28 10:01:39 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('fashion-accessories')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-28 16:48:34 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('activity-books')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-28 21:15:51 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('scooters')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,60 @@
+CRITICAL - 2023-03-23 01:22:07 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('action-games-and-toys')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 01:22:09 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('baby-utility')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 01:22:10 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('construction-and-building-toys')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 01:22:12 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('impulse-toys')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 01:22:15 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('ride-ons')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 01:22:18 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('school-supplies')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 01:22:20 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('scooters')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 01:22:24 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('travel')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 09:31:23 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('dolls-and-playsets')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-03-23 16:47:57 --> Class 'App\Models\ChMenuModel' not found
+in APPPATH/Controllers/Products.php on line 280.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->view('cleansers-and-detergents')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

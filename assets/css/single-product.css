@@ -1,0 +1,348 @@
+@charset "utf-8";
+/* 
+CSS Document 
+font-family: 'Poppins', sans-serif;
+font-family: 'Roboto', sans-serif; > Light 300,Regular 400,Medium 500,Bold 700
+
+*/
+.absolute{ position:absolute !important}
+.prodPics{ width:100%}
+p{ margin-bottom:5px;}
+#parent{
+ width:120px;
+ height:465px;
+ overflow:hidden;
+ margin:5px auto;
+}
+.child{
+ width:100px; margin:auto; height:120px;
+}
+#up{ background-image:url(../imgs/icons/arrow-down.png); background-position:center; background-repeat:no-repeat; opacity:0.5;}
+#down{ background-image:url(../imgs/icons/arrow-up.png); background-position:center; background-repeat:no-repeat; opacity:0.5;}
+#up:hover, #down:hover{ 
+    -webkit-animation: 1s ease 0s normal forwards 1 fadein;
+    animation: 1s ease 0s normal forwards 1 fadein;
+}
+#up, #down{
+    width: 55px;
+    height: 24px;
+    cursor: pointer;
+    margin: auto;
+    text-align: center;
+	overflow:hidden;
+
+}
+@keyframes fadein{
+    0% { opacity:0.5; }
+    66% { opacity:0.8; }
+    100% { opacity:1; }
+}
+
+@-webkit-keyframes fadein{
+    0% { opacity:0.5; }
+    66% { opacity:0.8; }
+    100% { opacity:1; }
+}
+
+.prod-color {
+    width: 15px;
+    height: 15px;
+    background: #CCC;
+    position: absolute;
+    top: 5px;
+    border-radius: 10px;
+    left: 60px;
+}
+.White{ background:#FFF !important}
+.Yellow{ background:#FF0 !important}
+.Orange{ background:#FC0 !important}
+.Brown{ background:#603 !important}
+.Black{ background:#000 !important}
+.Beige{ background:beige !important}
+.Purple{ background:purple !important}
+.Maroon{ background:#930 !important}
+.Cream{ background:#F7F7F7 !important}
+.Red{ background:#F00 !important}
+.Blue{ background:#006 !important}
+.Green{ background:#090 !important}
+.Multicolor{ background-image: conic-gradient(red, yellow, green);}
+
+.activeThumb{ border: solid 1px #f3764a;box-shadow: 0 0 3px #888;}
+.mainprodimg{ border:solid 1px #CCCCCC; position:relative;}
+.mainprodimg img{ width:96%; margin:2%;}
+.viewlightbox{ font-size:24px; cursor:pointer; position:absolute; bottom:15px; right:15px;background: #ffffff9e;
+    border-radius: 15px;
+    padding: 0 6px;}
+.rightpnl{ background:#f8f5ff; border:solid 1px #E7E7E7}
+.social-share{ padding:5px 0 0; margin:0; text-align:right;}
+.social-share li{ display:inline-block; padding:2px;font-family: 'Roboto', sans-serif;}
+.social-share li a{ color:inherit}
+.social-share li i{ font-size:20px}
+.sale-prices{ color:#cf102d;font-weight: 500;font-size: 16px;}
+.mrp-prices{ color:#b4b4b4;font-weight: 500;font-size: 16px; text-decoration:line-through;}
+.discounts{ color:#2ba52e;font-weight: 500;font-size: 16px;}
+.mrp-prices .mdi-currency-inr:before{ text-decoration:line-through;}
+.single-category-name{ font-size:14px;font-family: 'Roboto', sans-serif; color:#306}
+.single-prod-name{ font-size:20px; font-weight:500;font-family: 'Roboto', sans-serif;}
+.btn-by-now{ background:#e74488; color:#FFF;}
+.btn-addto-bag{ background:#4f3d79; color:#FFF;}
+.minus-prod,.add-prod {
+    font-size: 27px;
+    line-height: 0px;
+	cursor:pointer; color:#CCC;
+}
+.minus-prod:hover,.add-prod:hover { color:#333}
+span.noofprod {
+    padding: 5px 12px;
+    border: solid 1px #CCC;
+    line-height: 1px;
+    font-size: 14px;
+    border-radius: 4px;
+	margin:0 5px;
+}
+.prodinfo-div{font-family: 'Roboto', sans-serif;}
+.prod-description{ color:#4f3d79; font-size:18px;font-family: 'Roboto', sans-serif;}
+
+.other-info,.specifications{font-family: 'Roboto', sans-serif; font-size:14px;}
+.other-info span,.specifications span{ font-weight:500}
+.inn-heading {
+    font-family: 'Roboto', sans-serif;font-size: 14px;
+    font-weight: 500;
+	margin-bottom:10px
+}
+.keyfeature ul{ padding:0 15px; font-size:14px; color:#454446; font-weight:400;}
+.keyfeature ul li {
+    list-style: disc;
+}
+.description-div{font-size:13px; color:#454446}
+.other-info ul li,.specifications ul li {
+    padding: 3px;
+}
+
+.bg-other-products{ background:#f8f5ff; padding:15px 0}
+.bg-buy-togather{ background:#FFF; padding:15px 0;}
+.bg-other-products h3{ color:#4f3d79;}
+.otherImages {
+    background: #FFF;
+    padding: 15px;
+    box-shadow: 0px 0px 3px #CCC;
+    margin-bottom: 15px;
+    margin-top: 5px;
+}
+.prod-name,.prod-prices{ text-align:center;}
+#comboTabs {font-size: 14px;}
+.combname {
+    font-size: 12px;
+    padding: 5px 0;
+    height: 40px;
+    overflow: hidden;
+}
+.combprices .sale-prices,.combprices .mrp-prices,.combprices .discounts{ font-size:13px !important}
+.prod-plus, .prod-equal{
+    font-size: 30px;
+    font-weight: 900;
+    color: #233656;
+}
+/*.position-icon { margin-top: 99px;}*/
+.combprices { padding-bottom: 15px;}
+.final-prices{ font-size:16px}
+.flxalign { align-items:center;}
+
+
+
+/* ****************** COMBO TABS ******************** */
+#comboTabs .tab-content { padding : 15px;margin-top: 15px;}
+#comboTabs .nav-pills > li > a {
+  border-radius: 0;color: #CCC;
+    padding: 5px 10px;
+    text-decoration: none;
+}
+#comboTabs .nav-pills > li > a:hover { color:#000;}
+.activeTab a{ color:#000 !important;}
+#comboTabs ul li .active{ color:#000 !important; font-weight:400}
+
+
+
+/* ****************** slider css ********************* */
+
+/*
+    code by Iatek LLC 2018 - CC 2.0 License - Attribution required
+    code customized by Azmind.com
+*/
+.carousel-control-next { right: -55px;}
+.carousel-control-prev {left: -55px;}
+.carousel-control-next, .carousel-control-prev{ width:5%;}
+.carousel-control-next-icon{ background-image:url(../imgs/cr-arrow-right.png);}
+.carousel-control-prev-icon{ background-image:url(../imgs/cr-arrow-left.png);}
+.carousel-control-next-icon, .carousel-control-prev-icon {
+    display: inline-block;
+    width: 41px;
+    height: 41px;
+    background-size: 100% 100%;
+}
+@media (min-width: 768px) and (max-width: 991px) {
+    /* Show 4th slide on md if col-md-4*/
+    .carousel-inner .active.col-md-4.carousel-item + .carousel-item + .carousel-item + .carousel-item {
+        position: absolute;
+        top: 0;
+        right: -33.3333%;  /*change this with javascript in the future*/
+        z-index: -1;
+        display: block;
+        visibility: visible;
+    }
+}
+@media (min-width: 576px) and (max-width: 768px) {
+    /* Show 3rd slide on sm if col-sm-6*/
+    .carousel-inner .active.col-sm-6.carousel-item + .carousel-item + .carousel-item {
+        position: absolute;
+        top: 0;
+        right: -50%;  /*change this with javascript in the future*/
+        z-index: -1;
+        display: block;
+        visibility: visible;
+    }
+}
+@media (min-width: 576px) {
+    .carousel-item {
+        margin-right: 0;
+    }
+    /* show 2 items */
+    .carousel-inner .active + .carousel-item {
+        display: block;
+    }
+    .carousel-inner .carousel-item.active:not(.carousel-item-right):not(.carousel-item-left),
+    .carousel-inner .carousel-item.active:not(.carousel-item-right):not(.carousel-item-left) + .carousel-item {
+        transition: none;
+    }
+    .carousel-inner .carousel-item-next {
+        position: relative;
+        transform: translate3d(0, 0, 0);
+    }
+    /* left or forward direction */
+    .active.carousel-item-left + .carousel-item-next.carousel-item-left,
+    .carousel-item-next.carousel-item-left + .carousel-item,
+    .carousel-item-next.carousel-item-left + .carousel-item + .carousel-item {
+        position: relative;
+        transform: translate3d(-100%, 0, 0);
+        visibility: visible;
+    }
+    /* farthest right hidden item must be also positioned for animations */
+    .carousel-inner .carousel-item-prev.carousel-item-right {
+        position: absolute;
+        top: 0;
+        left: 0;
+        z-index: -1;
+        display: block;
+        visibility: visible;
+    }
+    /* right or prev direction */
+    .active.carousel-item-right + .carousel-item-prev.carousel-item-right,
+    .carousel-item-prev.carousel-item-right + .carousel-item,
+    .carousel-item-prev.carousel-item-right + .carousel-item + .carousel-item {
+        position: relative;
+        transform: translate3d(100%, 0, 0);
+        visibility: visible;
+        display: block;
+        visibility: visible;
+    }
+}
+/* MD */
+@media (min-width: 768px) {
+    /* show 3rd of 3 item slide */
+    .carousel-inner .active + .carousel-item + .carousel-item {
+        display: block;
+    }
+    .carousel-inner .carousel-item.active:not(.carousel-item-right):not(.carousel-item-left) + .carousel-item + .carousel-item {
+        transition: none;
+    }
+    .carousel-inner .carousel-item-next {
+        position: relative;
+        transform: translate3d(0, 0, 0);
+    }
+    /* left or forward direction */
+    .carousel-item-next.carousel-item-left + .carousel-item + .carousel-item + .carousel-item {
+        position: relative;
+        transform: translate3d(-100%, 0, 0);
+        visibility: visible;
+    }
+    /* right or prev direction */
+    .carousel-item-prev.carousel-item-right + .carousel-item + .carousel-item + .carousel-item {
+        position: relative;
+        transform: translate3d(100%, 0, 0);
+        visibility: visible;
+        display: block;
+        visibility: visible;
+    }
+}
+/* LG */
+@media (min-width: 991px) {
+    /* show 4th item */
+    .carousel-inner .active + .carousel-item + .carousel-item + .carousel-item {
+        display: block;
+    }
+    .carousel-inner .carousel-item.active:not(.carousel-item-right):not(.carousel-item-left) + .carousel-item + .carousel-item + .carousel-item {
+        transition: none;
+    }
+    /* Show 5th slide on lg if col-lg-3 */
+    .carousel-inner .active.col-lg-3.carousel-item + .carousel-item + .carousel-item + .carousel-item + .carousel-item {
+        position: absolute;
+        top: 0;
+        right: -25%;  /*change this with javascript in the future*/
+        z-index: -1;
+        display: block;
+        visibility: visible;
+    }
+    /* left or forward direction */
+    .carousel-item-next.carousel-item-left + .carousel-item + .carousel-item + .carousel-item + .carousel-item {
+        position: relative;
+        transform: translate3d(-100%, 0, 0);
+        visibility: visible;
+    }
+    /* right or prev direction //t - previous slide direction last item animation fix */
+    .carousel-item-prev.carousel-item-right + .carousel-item + .carousel-item + .carousel-item + .carousel-item {
+        position: relative;
+        transform: translate3d(100%, 0, 0);
+        visibility: visible;
+        display: block;
+        visibility: visible;
+    }
+}
+
+
+@media only screen and (max-width:768px) {
+    
+    .prod-thumbs { width:100% !important;display: flex;
+    align-items: center;}
+    .prod-img { width:100% !important;}
+    .prodPics .row { flex-direction: column-reverse;
+    width: 100%;
+    margin: 0px !important;}
+    .prod-thumbs .child {width: 60px;
+    margin: auto;
+    height: 60px;
+    display: inline-block;
+    }
+    .prod-thumbs .child img { 
+    height: 60px;
+    width: 60px;
+    }
+    #parent {
+    width: 100%;
+    height: 60px;
+    overflow: hidden;
+    margin: 5px auto;
+}
+#up,#down{transform: rotate(90deg);}
+.nopadtabs  , #comboTabs{ padding:0px !important; margin-top:20px;}
+#comboTabs .nav-pills > li > a { font-size:12px !important;}
+.position-icon { margin-top:0px !important;}
+.btn-by-now , .btn-addto-bag { margin:10px 0px;}
+    
+}
+
+.product-code{
+    font-size: 14px;
+}
+.product-code span{
+    font-weight: 600;
+}

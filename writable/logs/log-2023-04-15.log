@@ -1,0 +1,30 @@
+CRITICAL - 2023-04-15 01:00:58 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'home', 'Baby-Creams-&-oilntments.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-15 05:49:23 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('kids-clothing-dresses')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-15 06:22:55 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('perlu-site-verification.txt')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-15 06:58:58 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'home', 'Baby-Creams-&-oilntments.png')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-04-15 07:23:01 --> Call to a member function mainMenusLeft() on null
+in APPPATH/Controllers/Home.php on line 278.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->view('FCPATH/uploads', 'home', 'childrens-party-wear-dress.jpg')
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

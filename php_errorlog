@@ -1,0 +1,10 @@
+[17-Oct-2022 05:50:41 UTC] PHP Fatal error:  require(): Failed opening required '/home/customer/www/myfirstoys.com/public_html/app/Config/Paths.php' (include_path='.:/usr/local/php74/pear') in /home/customer/www/myfirstoys.com/public_html/index.php on line 32
+[03-Feb-2023 09:18:27 UTC] PHP Fatal error:  require(): Failed opening required '/home/customer/www/myfirstoys.com/public_html/assets/twilio-php-main/src/Twilio/autoload.php' (include_path='.:/usr/local/php74/pear') in /home/customer/www/myfirstoys.com/public_html/test.php on line 3
+[03-Feb-2023 09:25:06 UTC] PHP Fatal error:  Uncaught Twilio\Exceptions\RestException: [HTTP 400] Unable to create record: Permission to send an SMS has not been enabled for the region indicated by the 'To' number: +12408399485. in /home/customer/www/myfirstoys.com/public_html/assets/twilio-php-main/src/Twilio/Version.php:88
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/assets/twilio-php-main/src/Twilio/Version.php(223): Twilio\Version->exception(Object(Twilio\Http\Response), 'Unable to creat...')
+#1 /home/customer/www/myfirstoys.com/public_html/assets/twilio-php-main/src/Twilio/Rest/Api/V2010/Account/MessageList.php(72): Twilio\Version->create('POST', '/Accounts/AC7d9...', Array, Array)
+#2 /home/customer/www/myfirstoys.com/public_html/test.php(16): Twilio\Rest\Api\V2010\Account\MessageList->create('+12408399485', Object(Twilio\Values))
+#3 {main}
+  thrown in /home/customer/www/myfirstoys.com/public_html/assets/twilio-php-main/src/Twilio/Version.php on line 88
+[17-Aug-2023 01:41:38 Asia/Kolkata] PHP Fatal error:  Cannot use isset() on the result of an expression (you can use "null !== expression" instead) in /home/customer/www/myfirstoys.com/public_html/app/Views/user/pages.php on line 122

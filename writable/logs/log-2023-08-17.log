@@ -1,0 +1,186 @@
+CRITICAL - 2023-08-17 01:32:12 --> syntax error, unexpected '(', expecting identifier (T_STRING) or variable (T_VARIABLE) or '{' or '$'
+in APPPATH/Views/user/pages.php on line 123.
+ 1 SYSTEMPATH/View/View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH/Common.php(1142): CodeIgniter\View\View->render('user/pages', [], true)
+ 3 APPPATH/Controllers/Home.php(717): view('user/pages', [...])
+ 4 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->useraccount('profile')
+ 5 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-17 01:41:38 --> Cannot use isset() on the result of an expression (you can use "null !== expression" instead)
+in APPPATH/Views/user/pages.php on line 122.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2023-08-17 03:01:10 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys-bff-...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 03:01:10 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys-bff-doll-for-fashion-toy-with-9-surprises-including-outfit-and-accessories-for-3-years-and-above-jenna')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-08-17 03:29:13 --> Cannot use object of type App\Models\UserModel as array
+in APPPATH/Controllers/Home.php on line 676.
+ 1 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Home->achangepropic()
+ 2 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-17 15:58:37 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys---fa...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 15:58:37 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys---family-hand-puppets-set-of-6-pcs-9-11-inches-storytelling-puppets-for-kids-hand-puppets-for-kids-puppet-toy-puppets-for-kids-educational-puppets-for-kids-learning')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-17 18:32:29 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys-sunn...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 18:32:29 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys-sunny-ride-on-and-car-for-kids-with-music-and-horn-steering-push-car-for-baby-with-backrest-safety-guard-under-seat-storage-and-big-wheels-ride-on-for-kids-1-to-3-years-upto-25-kgs-pink')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-17 18:32:55 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'sunny-ride-on-a...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 18:32:55 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'sunny-ride-on-and-car-for-kids-with-music-and-horn-steering-push-car-for-baby-with-backrest-safety-guard-under-seat-storage-and-big-wheels-ride-on-for-kids-1-to-3-years-upto-25-kgs-pink---myfirstoys')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-17 18:33:14 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'sunny-ride-on-a...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 18:33:14 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'sunny-ride-on-and-car-for-kids-with-music-and-horn-steering-push-car-for-baby-with-backrest-safety-guard-under-seat-storage-and-big-wheels-ride-on-for-kids-1-to-3-years-upto-25-kgs-pink---myfirstoys-')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-17 18:33:43 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys-sunn...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 18:33:43 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('games-and-toys', 'myfirstoys-sunny-ride-on-and-car-for-kids-with-music-and-horn-steering-push-car-for-baby-with-backrest-safety-guard-under-seat-storage-and-big-wheels-ride-on-for-kids-1-to-3-years-upto-25-kgs-pink')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-17 19:02:35 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('sports-and-outd...', 'myfirstoys-ball...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 19:02:35 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('sports-and-outdoor', 'myfirstoys-ball-pool-with-20-balls-playing-items-indoor-ball-pool-hoop-portable-kids-activity-play-area-boundaries-for-toddlers-white')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-08-17 19:17:34 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1 in /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php:292
+Stack trace:
+#0 /home/customer/www/myfirstoys.com/public_html/system/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM m...', 0)
+#1 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM m...')
+#2 /home/customer/www/myfirstoys.com/public_html/system/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM m...')
+#3 /home/customer/www/myfirstoys.com/public_html/app/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM m...')
+#4 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(902): App\Controllers\Products->single_product_view('sports-and-outd...', 'myfirstoys-fris...')
+#5 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+#6 /home/customer/www/myfirstoys.com/public_html/system/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#7 /home/customer/www/myfirstoys.com/public_html/index.php(67): CodeIgniter\CodeIgniter->run()
+#8 {main}
+CRITICAL - 2023-08-17 19:17:34 --> You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ' product_categories) LIMIT 8' at line 1
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 292.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(292): mysqli->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(693): CodeIgniter\Database\MySQLi\Connection->execute('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 3 SYSTEMPATH/Database/BaseConnection.php(620): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 4 APPPATH/Controllers/Products.php(628): CodeIgniter\Database\BaseConnection->query('SELECT * FROM mft_product WHERE FIND_IN_SET(, product_categories) LIMIT 8')
+ 5 SYSTEMPATH/CodeIgniter.php(902): App\Controllers\Products->single_product_view('sports-and-outdoor', 'myfirstoys-frisbee-flying-disc-toy-for-kidsdogs-unbreakable-soft-flexible-virgin-plastic-colour-red-diameter-23-centimeters')
+ 6 SYSTEMPATH/CodeIgniter.php(457): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Products))
+ 7 SYSTEMPATH/CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH/index.php(67): CodeIgniter\CodeIgniter->run()

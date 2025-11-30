@@ -1,0 +1,8 @@
+@charset "utf-8";
+/* CSS Document user area style*/
+#myTab .nav-item a{ border-radius:0 !important}
+#myTab .nav-link.active{background-color: #1aab9c; color:#FFF;}
+#myTab .nav-item {background-color: #efefef;border-bottom: solid 1px #e7e1e1;}
+#myTab .nav-item a{ color:#333}
+#myTab .nav-item a i{ margin-right:15px}
+#myTabContent .tab-pane h2{ font-size:22px; font-weight:500; margin-bottom:0;}

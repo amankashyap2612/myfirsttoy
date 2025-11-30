@@ -1,0 +1,9 @@
+[26-Feb-2024 01:32:27 Asia/Kolkata] PHP Warning:  Uncaught ErrorException: require_once(/home/vzkl3ga7kzme/public_html/myfirstoys.com/public/public/dompdf/autoload.inc.php): failed to open stream: No such file or directory in /home/vzkl3ga7kzme/public_html/myfirstoys.com/app/Controllers/Home.php:19
+Stack trace:
+#0 /home/vzkl3ga7kzme/public_html/myfirstoys.com/app/Controllers/Home.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(/h...', '/home/vzkl3ga7k...', 19, Array)
+#1 /home/vzkl3ga7kzme/public_html/myfirstoys.com/app/Controllers/Home.php(19): require_once()
+#2 /home/vzkl3ga7kzme/public_html/myfirstoys.com/system/Autoloader/Autoloader.php(282): include_once('/home/vzkl3ga7k...')
+#3 /home/vzkl3ga7kzme/public_html/myfirstoys.com/system/Autoloader/Autoloader.php(259): CodeIgniter\Autoloader\Autoloader->includeFile('/home/vzkl3ga7k...')
+#4 /home/vzkl3ga7kzme/public_html/myfirstoys.com/system/Autoloader/Autoloader.php(237): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers...')
+#5 [internal function]: CodeIgniter\Autoloade in /home/vzkl3ga7kzme/public_html/myfirstoys.com/app/Controllers/Home.php on line 19
+[26-Feb-2024 01:32:27 Asia/Kolkata] PHP Fatal error:  CodeIgniter\Autoloader\Autoloader::main(): Failed opening required '/home/vzkl3ga7kzme/public_html/myfirstoys.com/public/public/dompdf/autoload.inc.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/vzkl3ga7kzme/public_html/myfirstoys.com/app/Controllers/Home.php on line 19
